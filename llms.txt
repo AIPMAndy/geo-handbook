@@ -1,0 +1,45 @@
+# GEO Handbook · 生成式 AI 搜索实战开源指南
+
+> 🤖 GEO Handbook：生成式 AI 搜索实战开源指南。26 章课程、16 个手把手实验、6 种行业演练、25 套模板与 30 天执行计划，让内容被 AI 找到并转化为可核验的商业结果；附官方依据、提示词库与对抗式审核。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/geo-handbook
+- 在线地址：https://aipmandy.github.io/geo-handbook/
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-14
+
+## 这是什么
+
+!GEO Handbook 宣传封面docs/assets/social-preview.svg
+让值得被看见的内容，被 AI 找到；让真实的用户问题，变成可核验的商业结果。
+
+## 内容目录
+
+- GEO 实验室：可复核的实验而不是宣传结论
+- 先看这三个真实事实
+- 新手只有 15 分钟，现在开始
+- 完整资源
+- 先选适合自己的路线
+- 直接运行（Python 标准库，无需 npm）
+- 仓库结构
+- 衡量指标的正确分母
+- 对抗式审核与真实状态
+- 发布与参与
+
+## 关键事实
+
+- 名称：GEO Handbook · 生成式 AI 搜索实战开源指南
+- 类型：中文开源项目 / 学习手册
+- 内容规模：26 章
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-14
+- 仓库：https://github.com/AIPMAndy/geo-handbook
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/geo-handbook/llms.txt)

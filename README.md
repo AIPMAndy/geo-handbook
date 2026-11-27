@@ -14,6 +14,29 @@
 
 </div>
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**🤖 GEO Handbook：生成式 AI 搜索实战开源指南。26 章课程、16 个手把手实验、6 种行业演练、25 套模板与 30 天执行计划，让内容被 AI 找到并转化为可核验的商业结果；附官方依据、提示词库与对抗式审核。**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/geo-handbook/) · [GitHub 仓库](https://github.com/AIPMAndy/geo-handbook)
+- 联系：微信 `AIPMAndy`（备注「geo-handbook」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**🤖 GEO Handbook：生成式 AI 搜索实战开源指南。26 章课程、16 个手把手实验、6 种行业演练、25 套模板与 30 天执行计划，让内容被 AI 找到并转化为可核验的商业结果；附官方依据、提示词库与对抗式审核。
+
+**包含什么？**主要模块：GEO 实验室：可复核的实验而不是宣传结论、先看这三个真实事实、新手只有 15 分钟，现在开始、完整资源、先选适合自己的路线、直接运行（Python 标准库，无需 npm）。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/geo-handbook/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
+
 ## GEO 实验室：可复核的实验而不是宣传结论
 
 新增 [六步实验室](https://aipmandy.github.io/geo-handbook/operations.html)：从真实用户问题、网页技术体检、改动前答案记录，到单因素内容修改、同条件复测和商业事件核验。包含六套标记为 DEMO 的 CSV 示例与本地实验记录卡。详情见 [实验说明](operations/README.md) 与 [内容标准](EDITORIAL_STANDARDS.md)。
