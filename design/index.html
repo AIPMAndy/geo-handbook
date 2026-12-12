@@ -30,7 +30,7 @@
 <div class="gl-copy">
 <div class="deck-kicker"><span class="lang-cn" lang="zh-CN">GEO · AI 搜索验证</span><span class="lang-en" lang="en">Generative engine optimization</span></div>
 <h1><span class="lang-cn" lang="zh-CN">AI 提到了你。<br><em>引用对了吗？</em></span><span class="lang-en" lang="en">Mentioned by AI.<br><em>Cited correctly?</em></span></h1>
-<p class="deck-intro"><span class="lang-cn" lang="zh-CN">拿同一段原文，对比三种回答。先分清提及、引用和误引，再去验证自己的网页。</span><span class="lang-en" lang="en">Compare three answers against one source. Spot the difference between a mention, a citation and an unsupported claim.</span></p>
+<p class="deck-intro"><span class="lang-cn" lang="zh-CN">拿同一段原文，对比三种回答。先分清提及、引用和误引，再去验证自己的网页。</span><span class="lang-en" lang="en">Compare three answers against one source. Spot the difference between a mention, a citation and an unsupported claim.</span><a class="wk-jump" href="#worksheet"><span class="lang-cn" lang="zh-CN">核算有效引用</span><span class="lang-en" lang="en">Check citation coverage</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v13m-6-6 6 6 6-6"/></svg></a></p>
 <div class="deck-actions"><a href="diagnose.html" class="deck-cta"><span class="lang-cn" lang="zh-CN">检查我的网页</span><span class="lang-en" lang="en">Check my page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><button type="button" class="deck-share" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 10a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/></svg><span class="lang-cn" lang="zh-CN">分享练习</span><span class="lang-en" lang="en">Share test</span></button></div>
 </div>
 <div class="gl-demo"><div class="gl-header"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 4H3v16h4M17 4h4v16h-4M12 7v10M7 12h10M9 9l6 6M9 15l6-6"/></svg><span><span class="lang-cn" lang="zh-CN">引用对照 · 虚构示例</span><span class="lang-en" lang="en">Fictional example</span></span><i></i></div>
@@ -39,6 +39,63 @@
 <div class="gl-tools"><a href="handbook.html" class="deck-text"><span class="lang-cn" lang="zh-CN">26 章课程</span><span class="lang-en" lang="en">26 lessons</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a href="labs.html" class="deck-text"><span class="lang-cn" lang="zh-CN">16 个实验</span><span class="lang-en" lang="en">16 labs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a href="measure.html" class="deck-text"><span class="lang-cn" lang="zh-CN">分析 CSV</span><span class="lang-en" lang="en">Analyze CSV</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a href="pricing.html" class="deck-text"><span class="lang-cn" lang="zh-CN">交付报价</span><span class="lang-en" lang="en">Pricing</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
 
 </div></div>
+<div id="worksheet" role="region" tabindex="-1" aria-labelledby="wk-title">
+ <div class="wk-grid">
+  <div class="wk-left">
+   <div class="wk-kicker"><span>CITATION / AUDIT</span><span id="wk-choice"></span></div>
+   <h2 id="wk-title"><span class="lang-cn" lang="zh-CN">多少条回答真的有依据？</span><span class="lang-en" lang="en">How many answers cite the right source?</span></h2>
+   <p id="wk-desc"><span class="lang-cn" lang="zh-CN">选同一平台的自然提问。排除品牌直搜，只算已触发的回答。</span><span class="lang-en" lang="en">Use one platform. Exclude brand searches and questions with no generated answer.</span></p>
+   <p id="wk-received" hidden></p>
+   <form id="wk-form" novalidate autocomplete="off" aria-labelledby="wk-title">
+    <div class="wk-fields"><label for="wk-field-0"><span id="wk-label-0"><span class="lang-cn" lang="zh-CN">有效回答数</span><span class="lang-en" lang="en">Eligible answers</span></span><input id="wk-field-0" type="text" inputmode="numeric" maxlength="20" aria-describedby="wk-error" required></label><label for="wk-field-1"><span id="wk-label-1"><span class="lang-cn" lang="zh-CN">其中自有链接支持原文的回答数</span><span class="lang-en" lang="en">Answers supported by a link to your site</span></span><input id="wk-field-1" type="text" inputmode="numeric" maxlength="20" aria-describedby="wk-error" required></label></div>
+    <p id="wk-error" class="wk-error" role="alert"></p>
+    <div class="wk-controls"><button type="submit" class="wk-primary"><span class="lang-cn" lang="zh-CN">计算样本引用率</span><span class="lang-en" lang="en">Check the sample</span></button><button type="button" class="wk-plain" id="wk-example"><span class="lang-cn" lang="zh-CN">填入示例</span><span class="lang-en" lang="en">Use example</span></button></div>
+    <p class="wk-small"><span class="lang-cn" lang="zh-CN">免费使用，输入只在本页处理。</span><span class="lang-en" lang="en">Free to use. Entries stay on this page.</span></p>
+   </form>
+  </div>
+  <div class="wk-slip">
+   <div class="wk-top"><span id="wk-label"></span><span aria-hidden="true">[ URL ]</span></div>
+   <div id="wk-output" tabindex="-1" aria-labelledby="wk-head" role="group">
+    <h3 id="wk-head"></h3>
+    <div class="wk-scale" aria-hidden="true"><i id="wk-meter"></i></div><p id="wk-basis"></p>
+    <ol id="wk-list"></ol>
+   </div>
+   <div class="wk-controls wk-tools">
+    <button type="button" id="wk-copy"><span class="lang-cn" lang="zh-CN">复制结果</span><span class="lang-en" lang="en">Copy result</span></button>
+    <button type="button" id="wk-download"><span class="lang-cn" lang="zh-CN">下载 TXT ↓</span><span class="lang-en" lang="en">Save TXT ↓</span></button>
+    <button type="button" id="wk-share"><span class="lang-cn" lang="zh-CN">分享练习 ↗</span><span class="lang-en" lang="en">Share exercise ↗</span></button>
+   </div>
+   <p class="wk-small"><span class="lang-cn" lang="zh-CN">只分享当前练习和公开示例，输入和笔记不会进入链接。</span><span class="lang-en" lang="en">The link shares this exercise and its public example only. Entries and notes stay private.</span></p>
+   <p class="wk-small" role="status" id="wk-feedback"></p>
+  </div>
+ </div>
+ <details id="wk-service">
+  <summary><span><span class="lang-cn" lang="zh-CN">讨论引用核验方案 · 可选咨询</span><span class="lang-en" lang="en">Plan a citation review · Optional</span></span><span aria-hidden="true" class="wk-plus"></span></summary>
+  <div class="wk-consult">
+   <div>
+    <h3><span class="lang-cn" lang="zh-CN">AI 搜索引用核验</span><span class="lang-en" lang="en">AI citation review</span></h3>
+    <p><span class="lang-cn" lang="zh-CN">可与 Andy 讨论哪些品牌事实需要补证，以及如何设计同题复测。</span><span class="lang-en" lang="en">Ask Andy which claims need evidence and how to repeat the same queries.</span></p>
+    <p class="wk-small"><span class="lang-cn" lang="zh-CN">可先整理问题，再自行联系。范围、费用和交付时间须双方确认，不保证经营结果。</span><span class="lang-en" lang="en">Prepare a question before contacting Andy. Agree on scope, fees and timing directly. Business outcomes vary.</span></p>
+    <a id="wk-offer" href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank"><span class="lang-cn" lang="zh-CN">查看 Andy 的服务 ↗</span><span class="lang-en" lang="en">Explore Andy’s services ↗</span></a>
+   </div>
+   <div>
+    <form id="wk-ask" novalidate autocomplete="off">
+     <label for="wk-goal"><span class="lang-cn" lang="zh-CN">这次希望解决什么？请勿填写个人信息或客户资料。</span><span class="lang-en" lang="en">What do you want to resolve? Leave out names and customer data.</span></label>
+     <textarea id="wk-goal" rows="2" maxlength="240" aria-describedby="wk-ask-error"></textarea>
+     <label for="wk-time"><span class="lang-cn" lang="zh-CN">希望何时开始？</span><span class="lang-en" lang="en">When do you want to start?</span></label>
+     <select id="wk-time" aria-describedby="wk-ask-error"><option value="" data-english="Select a time frame">请选择时间</option><option value="week" data-english="Within a week">一周内</option><option value="month" data-english="Within a month">一个月内</option><option value="later" data-english="Later than a month">一个月以后</option></select>
+     <p id="wk-ask-error" class="wk-error" role="alert"></p>
+     <button type="submit" class="wk-primary"><span class="lang-cn" lang="zh-CN">预览咨询摘要</span><span class="lang-en" lang="en">Preview request</span></button>
+    </form>
+    <div id="wk-preview" hidden>
+     <label for="wk-text"><span class="lang-cn" lang="zh-CN">尚未发送。检查内容后，自行复制给 Andy。</span><span class="lang-en" lang="en">Not sent. Review the request and copy it to Andy yourself.</span></label>
+     <textarea readonly id="wk-text" rows="6"></textarea>
+     <div class="wk-controls"><button id="wk-copy-request" type="button" class="wk-primary"><span class="lang-cn" lang="zh-CN">复制摘要</span><span class="lang-en" lang="en">Copy request</span></button><button id="wk-copy-id" type="button" class="wk-plain"><span class="lang-cn" lang="zh-CN">复制微信 AIPMAndy</span><span class="lang-en" lang="en">Copy WeChat ID AIPMAndy</span></button></div>
+    </div>
+   </div>
+  </div>
+ </details>
+</div>
 <div id="author-links" class="deck-author"><div class="deck-width">
     <div class="deck-id"><span>Andy</span><span><span class="lang-cn" lang="zh-CN">微信 </span><span class="lang-en" lang="en">WeChat </span><strong>AIPMAndy</strong></span>
     <button type="button" data-copy-id><span class="lang-cn" lang="zh-CN">复制微信号</span><span class="lang-en" lang="en">Copy ID</span></button><span class="wechat-feedback" role="status"></span></div>
