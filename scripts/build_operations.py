@@ -105,19 +105,7 @@ def attach_navigation(text: str, root: str) -> str:
 
 
 def build_html() -> str:
-    index = (DOCS / 'index.html').read_text(encoding='utf-8')
-    marker = re.search(r'<main\s+id=[\'"]content[\'"]\s*>', index)
-    if marker is None or '</main>' not in index[marker.end():]:
-        raise RuntimeError('Expected site HTML layout unavailable')
-    open_main = '<main id="content">'
-    head = index[:marker.start()]
-    tail = index[marker.end():].split('</main>', 1)[1]
-    head = re.sub(r'<title>.*?</title>', '<title>GEO 实验室｜可复核的 AI 搜索验证 · GEO Handbook</title>', head, count=1)
-    head = re.sub(r'<meta name="description" content="[^"]*">',
-                  '<meta name="description" content="六个可执行的 GEO 验证实验，包含基线、技术检查、答案采样、最小改动和复测。">', head, count=1)
-    head = head.replace('geo-handbook/index.html', 'geo-handbook/operations.html')
-    head = head.replace('</head>', '<link rel="stylesheet" href="assets/evidence-lab.css"></head>', 1)
-    head = attach_navigation(head, '')
+    from build import frame
     cards = []
     for x in EXPERIMENTS:
         steps = ''.join('<li>' + h(s) + '</li>' for s in x['steps'])
@@ -162,7 +150,12 @@ def build_html() -> str:
       <a href="https://www.bing.com/webmasters" rel="noopener" target="_blank">Bing Webmaster Tools</a></div>
       </section>'''
     script = '''<script>(function(){"use strict";const $=id=>document.getElementById(id);let output="";$("lab-generate").addEventListener("click",function(){const q=$("lab-question").value.trim(),u=$("lab-url").value.trim(),b=$("lab-baseline").value,a=$("lab-after").value,id=$("lab-id").value.trim()||"未编号";if(!q||!u||!b||!a){$("lab-output").textContent="请填写客户问题、目标页面和两个观察日期。";return}if(a<b){$("lab-output").textContent="复测日期不能早于基线日期。";return}if(!/^https?:\\/\\/[^\\s]+$/i.test(u)){$("lab-output").textContent="目标页面需要是完整的 HTTP(S) URL。";return}output=["实验编号："+id,"客户真实问题："+q,"目标页面："+u,"观察平台："+$("lab-platform").value,"基线日期："+b,"复测日期："+a,"准备记录：固定问题文本、地区、账号状态、搜索触发与回答原文","修改记录：保存网页版本及改动说明","验收规则：只在同条件有效样本中比较，展示分子分母和失败样本","允许结论：仅报告观察结果；无法排除其他影响时不得声称因果"].join("\\n");$("lab-output").textContent=output});$("lab-copy").addEventListener("click",async function(){if(!output)return;try{await navigator.clipboard.writeText(output);this.textContent="已复制"}catch{$("lab-output").textContent=output+"\\n请手动复制上方内容。"}})})();</script>'''
-    return head + open_main + body + '</main>' + tail.replace('</body>', script + '</body>', 1)
+    page = frame('GEO 实验室｜可复核的 AI 搜索验证',
+                 '六个可执行的 GEO 验证实验，包含基线、技术检查、答案采样、最小改动和复测。',
+                 body, slug='operations.html')
+    page = attach_navigation(page, '')
+    page = page.replace('</head>', '<link rel="stylesheet" href="assets/evidence-lab.css"></head>', 1)
+    return page.replace('</body>', script + '</body>', 1)
 
 
 def build() -> None:
@@ -203,9 +196,11 @@ def build() -> None:
         if 'downloads' in page.parts or page.name == 'operations.html':
             continue
         original = page.read_text(encoding='utf-8')
-        updated = attach_navigation(original, path_prefix(page))
+        updated = re.sub(r'href="labs.html" data-lab-url="(operations\.html(?:#e03)?)"',
+                         r'href="\1"', original)
+        updated = attach_navigation(updated, path_prefix(page))
         if page.name == 'index.html' and 'id="evidence-lab-entry"' not in updated:
-            feature = '''<section class="section" id="evidence-lab-entry"><div class="container"><div class="eyebrow">EVIDENCE LAB</div><h2>用可复核的实验，而不是猜测，优化 GEO。</h2><p class="intro">六个操作实验、六套记录表格、一个本地实验卡生成器。从真实用户问题到技术检查、基线采样、内容改动与复测。</p><div class="actions"><a class="btn" href="operations.html">进入 GEO 实验室 →</a></div></div></section>'''
+            feature = '''<section class="section" id="evidence-lab-entry"><div class="container"><div class="eyebrow">EVIDENCE LAB</div><h2>建一份可复测的实验记录</h2><p class="intro">六个操作实验、六套记录表格、一个本地实验卡生成器。从真实用户问题到技术检查、基线采样、内容改动与复测。</p><div class="actions"><a class="btn" href="operations.html">进入 GEO 实验室 →</a></div></div></section>'''
             updated = updated.replace('</main>', feature + '</main>', 1)
         if updated != original:
             page.write_text(updated, encoding='utf-8')

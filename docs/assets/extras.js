@@ -87,20 +87,37 @@ function csvSummary(rows,isDemo){
   target.innerHTML=`<h2>${isDemo?'合成样例分析（绝非实际业绩）':'本地 CSV 分析结果'}</h2>
   <div class="statbar"><div class="stat"><strong>${rows.length}</strong><span>文件行数</span></div><div class="stat"><strong>${valid.length}</strong><span>有效自然提问</span></div><div class="stat"><strong>${excluded.brand}</strong><span>排除品牌直搜</span></div><div class="stat"><strong>${excluded.notTriggered}</strong><span>排除未触发</span></div></div>
   <p class="tiny">引用=同时标记「是」且填写真实自有 URL；有 ${incomplete} 条引用标记缺少 URL，需人工补证。</p>
-  <div class="tablewrap"><table><thead><tr><th>阶段</th><th>平台</th><th>地区</th><th>有效样本</th><th>品牌提及</th><th>自有 URL 引用</th></tr></thead><tbody>${table||'<tr><td colspan="6">没有可统计的有效自然回答</td></tr>'}</tbody></table></div>
+  <div class="tablewrap" tabindex="0"><table><thead><tr><th>阶段</th><th>平台</th><th>地区</th><th>有效样本</th><th>品牌提及</th><th>自有 URL 引用</th></tr></thead><tbody>${table||'<tr><td colspan="6">没有可统计的有效自然回答</td></tr>'}</tbody></table></div>
   <div class="notice">找到 ${paired} 个相同平台、地区及问题原文的前后配对问法。若为 0，则不能把两组百分比当作同题复测。就算存在配对，也无法仅凭本表证明因果关系。</div>
   <p class="tiny">本地分析不核验 URL 属于谁，也不使用 AI 平台内部排名数据。请保留截图证据并人工验证。</p>`;
 }
 const demoRows=[];
 for(let i=0;i<12;i++)demoRows.push({date:i<6?'2026-10-01':'2026-11-01',platform:i%2?'ChatGPT Search':'Bing/Copilot',region:'zh-CN/中国大陆',phase:i<6?'baseline':'after',question_type:i===3?'brand':'natural',ai_answer_triggered:i===10?'0':'1',query:`教学问法 ${i%6}`,brand_mentioned:i%4===0?'1':'0',owned_url_cited:i%5===0?'1':'0',citation_url:i%5===0?'https://example.com/article':'',evidence:'SYNTHETIC'});
-$('#loadDemoCsv')?.addEventListener('click',()=>csvSummary(demoRows,true));
+let csvRequest=0;
+$('#loadDemoCsv')?.addEventListener('click',()=>{
+  csvRequest++;
+  $('#reportCsv').value='';
+  $('#csvResults').removeAttribute('aria-busy');
+  csvSummary(demoRows,true);
+});
 $('#reportCsv')?.addEventListener('change',async(e)=>{
-  const file=e.target.files?.[0];if(!file)return;
+  const request=++csvRequest;
+  const file=e.target.files?.[0];
   const result=$('#csvResults');
+  if(!file){
+    result.removeAttribute('aria-busy');
+    result.textContent='选择你自己的 CSV，或者点击合成演示数据。';
+    return;
+  }
+  result.textContent='正在本地读取 CSV…';
+  result.setAttribute('aria-busy','true');
   try{
     if(file.size>2097152)throw Error('CSV 文件超过 2 MiB；请按周期拆分');
-    const rows=parseCsv(await file.text());csvSummary(rows,false);
-  }catch(err){if(result)result.innerHTML='<h2>CSV 文件无法分析</h2><p>'+esc(err.message||err)+'</p><p class="tiny">请使用本项目监测工具导出的原始 CSV，核对是否包含 11 个必填列。</p>'}
+    const text=await file.text();
+    if(request!==csvRequest)return;
+    csvSummary(parseCsv(text),false);
+  }catch(err){if(request===csvRequest)result.innerHTML='<h2>CSV 文件无法分析</h2><p>'+esc(err.message||err)+'</p><p class="tiny">请使用本项目监测工具导出的原始 CSV，核对是否包含 11 个必填列。</p>'}
+  finally{if(request===csvRequest)result.removeAttribute('aria-busy')}
 });
 })();
 // Quote calculator module. Intentionally separate from the manual AI metrics.

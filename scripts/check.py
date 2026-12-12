@@ -49,7 +49,17 @@ for f in (D/'lessons').glob('*.html'):
 if len(list((D/'lessons').glob('*.html')))!=26:fail('可访问的单章页面不是26篇')
 if len(list((D/'labs').glob('*.html')))!=16:fail('可访问的实验页面不是16篇')
 if len(list((D/'cases').glob('*.html')))!=6:fail('可访问的演练页面不是6篇')
-if len([f for f in D.rglob('*.html') if 'downloads' not in f.parts])!=60:fail('正式站点页面数不是60篇')
+# The separate experiment build contributes only operations.html. A second
+# core build can still contain this file from an earlier full build.
+core = {f.relative_to(D).as_posix() for f in D.rglob('*.html') if 'downloads' not in f.relative_to(D).parts}
+required = {p for p in expected if p.endswith('.html')}
+for group, count in (('lessons', 26), ('labs', 16), ('cases', 6)):
+    required.update(f'{group}/{n:02}.html' for n in range(1, count + 1))
+if core - {'operations.html'} != required or len(required) != 60:
+    fail('基础站点的 60 个页面路径与目录不符')
+if 'operations.html' in core and 'operations.html' in (D/'sitemap.xml').read_text(encoding='utf-8'):
+    from check_operations import test
+    test()
 for f in (ROOT/'labs').glob('*.md'):
     txt=f.read_text(encoding='utf-8')
     if len(txt)<1500 or '## 最终验收' not in txt or '## 常见失败' not in txt:fail(f'实操实验质量不够 {f.name}')
