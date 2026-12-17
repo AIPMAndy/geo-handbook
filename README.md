@@ -2,13 +2,11 @@
 
 # GEO Handbook · 生成式 AI 搜索实战开源指南
 
-![GEO Handbook 宣传封面](docs/assets/social-preview.svg)
-
 **让值得被看见的内容，被 AI 找到；让真实的用户问题，变成可核验的商业结果。**
 
 **26 章课程 · 16 个手把手实验 · 6 种行业演练 · 25 套模板 · 30 天执行 · 61 个静态页面 · 3 个额外免费工具 · 对抗式审核**
 
-[🌐 在线网站](https://aipmandy.github.io/geo-handbook/) · [📍 三分钟上手](GEO_OPERATING_MANUAL.md) · [🧪 实操实验](labs/) · [🔬 GEO 实验室](https://aipmandy.github.io/geo-handbook/operations.html) · [📚 完整章节](chapters/) · [🧩 下载模板](templates/) · [🔍 官方依据](docs/sources.html) · [🚀 发布说明](PUBLISH.md)
+[🌐 在线网站](https://aipmandy.github.io/geo-handbook/) · [📍 三分钟上手](GEO_OPERATING_MANUAL.md) · [🧪 实操实验](labs/) · [🔬 GEO 实验室](https://aipmandy.github.io/geo-handbook/operations.html) · [📚 完整章节](chapters/) · [🧩 下载模板](templates/) · [🔍 官方依据](https://aipmandy.github.io/geo-handbook/sources.html) · [🚀 发布说明](PUBLISH.md)
 
 作者：**AI 酋长 Andy** · [官网](https://metaver.vip/) · 合作联系：微信 `AIPMAndy`
 
@@ -57,7 +55,7 @@
 2. 打开 [30 问模板](templates/02-question-bank-30.csv)，选 10 个实际有人问的问题；表中的 30 例只是教学素材，必须用客户原话验证。
 3. 打开 `docs/diagnose.html`，粘贴自己网站的**查看网页源代码**内容，检测 title / H1 / canonical / noindex / JSON-LD 等结构风险。
 4. 打开 `docs/tools.html`，手动记录 ChatGPT Search / Google / Bing 的自然问题、品牌提及和真实自有 URL 引用，导出 CSV。
-5. 打开 `docs/measure.html` 导入 CSV，并配合 [30 天清单](docs/30days.html) 优先修复一页真正对成交有帮助的内容。
+5. 打开[衡量工具](https://aipmandy.github.io/geo-handbook/measure.html)导入 CSV，并配合 [30 天清单](https://aipmandy.github.io/geo-handbook/30days.html) 优先修复一页真正对成交有帮助的内容。
 
 无后台权限者先做问题研究和公开页面的结构检查，不需要把任何账号密码交给作者。
 
