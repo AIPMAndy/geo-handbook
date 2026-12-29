@@ -37,7 +37,7 @@
   "等待输入。输入数据仅在你的设备上处理。": "Waiting for input. Your data stays on this device.",
   "建议下一步查看 Search Console URL Inspection、Bing Webmaster Tools，确认网页是否真的能被机器人抓取和索引。": "Follow up with a URL inspection in Search Console.",
   "开源免费 · 以可验证证据为准 · 最后核查 2026-11-05": "Free and open source · Last source review 2026-11-05",
-  "作者：AI 酋长 Andy · 微信 AIPMAndy ·": "Andy · WeChat AIPMAndy ·",
+  "作者：AI酋长Andy · 微信 AIPMAndy ·": "Andy · WeChat AIPMAndy ·",
   "公司官网": "Company",
   "咨询服务": "Consulting",
   "下载完整 PDF": "Download PDF",

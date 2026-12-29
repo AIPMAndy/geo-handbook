@@ -29,4 +29,4 @@
 - [OpenAI：Crawler 与抓取用途](https://developers.openai.com/api/docs/bots)
 - [Bing Webmaster Tools](https://www.bing.com/webmasters)
 
-作者：AI 酋长 Andy。联系渠道：官网 [metaver.vip](https://metaver.vip/)，微信 `AIPMAndy`。
+作者：AI酋长Andy。联系渠道：官网 [metaver.vip](https://metaver.vip/)，微信 `AIPMAndy`。
