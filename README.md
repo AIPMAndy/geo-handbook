@@ -8,7 +8,7 @@
 
 [🌐 在线网站](https://aipmandy.github.io/geo-handbook/) · [📍 三分钟上手](GEO_OPERATING_MANUAL.md) · [🧪 实操实验](labs/) · [🔬 GEO 实验室](https://aipmandy.github.io/geo-handbook/operations.html) · [📚 完整章节](chapters/) · [🧩 下载模板](templates/) · [🔍 官方依据](https://aipmandy.github.io/geo-handbook/sources.html) · [🚀 发布说明](PUBLISH.md)
 
-作者：**AI 酋长 Andy** · [官网](https://metaver.vip/) · 合作联系：微信 `AIPMAndy`
+作者：**AI酋长Andy** · [官网](https://metaver.vip/) · 合作联系：微信 `AIPMAndy`
 
 </div>
 
@@ -163,4 +163,8 @@ geo-handbook/
 
 项目采用 [MIT 开源协议](LICENSE)。问题反馈可在部署后使用 GitHub Issue，也可以参考 [贡献指南](CONTRIBUTING.md)。提交真实案例请提供可验证来源和使用许可，不要上传未脱敏的客户隐私信息。
 
-**AI 酋长 Andy** · [个人和企业服务官网](https://metaver.vip/) · 微信 `AIPMAndy`
+**AI酋长Andy** · [个人和企业服务官网](https://metaver.vip/) · 微信 `AIPMAndy`
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
