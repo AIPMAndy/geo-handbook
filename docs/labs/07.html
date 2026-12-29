@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><meta name="description" content="GEO Lab 07，含具体页面入口、操作、测试与失败处理。"><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="utf-8"><meta name="theme-color" content="#ffffff"><title>LAB 07｜robots.txt、搜索与训练爬虫的区别 · GEO Handbook</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://aipmandy.github.io/geo-handbook/labs/07.html"><meta property="og:url" content="https://aipmandy.github.io/geo-handbook/labs/07.html"><meta property="og:title" content="LAB 07｜robots.txt、搜索与训练爬虫的区别"><meta property="og:description" content="GEO Lab 07，含具体页面入口、操作、测试与失败处理。"><meta property="og:type" content="website"><meta property="og:image" content="https://aipmandy.github.io/geo-handbook/assets/share.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "LAB 07｜robots.txt、搜索与训练爬虫的区别 · GEO Handbook", "description": "GEO Lab 07，含具体页面入口、操作、测试与失败处理。", "url": "https://aipmandy.github.io/geo-handbook/labs/07.html", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "AI酋长Andy", "url": "https://metaver.vip/"}, "publisher": {"@type": "Organization", "name": "星觉科技", "url": "https://www.a6no1.cn/"}}</script></head><body><a class="skip" href="#content">跳转到正文</a><header><div class="nav"><a class="brand" href="../index.html"><i aria-hidden="true"></i> GEO Handbook</a><nav class="nav-links" aria-label="主导航"><a href="../index.html">首页</a><a href="../handbook.html">26 章教程</a><a href="../labs.html" aria-current="page">实操实验</a><a href="../cases.html">行业案例</a><a href="../30days.html">30 天计划</a><a href="../tools.html">工具箱</a><a href="../pricing.html">报价测算</a><a href="../operations.html">实验室</a><a href="../templates.html">模板</a><a href="../services.html">企业交付</a><a href="../sources.html">官方依据</a><a class="nav-cta" href="https://metaver.vip/" rel="noopener" target="_blank">认识 Andy ↗</a></nav></div></header><main id="content"><div class="container reading"><div class="pagehead"><div class="crumbs"><a href="../labs.html">16 个实操实验</a> / LAB 07｜robots.txt、搜索与训练爬虫的区别</div><div class="eyebrow">GEO FIELD LAB 07</div><h1>LAB 07｜robots.txt、搜索与训练爬虫的区别</h1><p>按顺序操作并留下证据后，才算完成；这是实际可执行的详细教程。</p></div><article class="md-article"><blockquote class="notice">所属模块：技术检查｜更新时间：2026-11-05｜性质：可复现实验，绝非 AI 引用保证。</blockquote>
+<h3>你做完会得到什么</h3>
+<p>分别理解 Googlebot、OAI-SearchBot 和 GPTBot，避免混淆搜索展示与模型训练。</p>
+<h3>准备（0–5 分钟）</h3>
+<p>只需电脑和网络浏览器、自己有权限的站点（部分实验无网站也能完成）。用 <code>docs/</code> 打开网站，用 <code>templates/</code> 保存可编辑文件；所有客户信息请先去标识化。</p>
+<h3>按顺序实操</h3>
+<h4>1. 打开自己的 /robots.txt</h4>
+<p>例如 <code>https://你的网站域名/robots.txt</code>，没有文件并不必然代表阻断。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>2. 逐条读规则</h4>
+<p>搜索 User-agent、Allow、Disallow；注意规则作用的路径和可能的匹配优先级。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>3. 核对官网原始定义</h4>
+<p>OpenAI 官方文档中 OAI-SearchBot 用于搜索；GPTBot 用于模型训练；ChatGPT-User 是用户动作访问。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>4. 检查防火墙/CDN</h4>
+<p>站点管理员核对源站拒绝日志、机器人管理规则；确认真实 IP 时以官方公布名单为准。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>5. 仅做有依据的改动</h4>
+<p>若希望搜索发现，评估开放公开页面的搜索访问；不要因为 GEO 需要而开放私人报告。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h3>最终验收（必须具备）</h3>
+<p>一张 <code>User-agent / 网站预期 / 实际策略 / 核验时间</code> 规则表。</p>
+<h3>常见失败和处理</h3>
+<p>禁止 GPTBot 不等于一定禁止 OAI-SearchBot，也不等于影响所有 AI 搜索。</p>
+<p>如果无法访问某个平台或没有后台权限：填写「未执行 / 无权限 / 无数据」，保留截图和阻塞原因，继续做不依赖权限的部分。不要凭空补零。</p>
+<h3>资料来源</h3>
+<p class="item-line">• <a class="textlink" href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener" target="_blank">Google：生成式 AI 搜索优化</a></p>
+<p class="item-line">• <a class="textlink" href="https://developers.openai.com/api/docs/bots" rel="noopener" target="_blank">OpenAI：搜索和训练爬虫</a></p>
+<p class="item-line">• <a class="textlink" href="https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c" rel="noopener" target="_blank">Bing AI Performance</a></p>
+<h3>进阶实操：可直接抄的细节与排障</h3>
+<h4>先看三个不同的名字</h4>
+<p>OpenAI 官方把 <strong>OAI-SearchBot</strong> 用在搜索相关自动抓取，把 <strong>GPTBot</strong> 用在可能关联基础模型训练的抓取，<strong>ChatGPT-User</strong> 对应用户发起的某些访问。不要因为名字都带「GPT」就当作同一个爬虫。Google 搜索另有 Googlebot 相关控制；Google-Extended 的作用需要按照官方文档单独理解。</p>
+<h4>robots.txt 示例的边界</h4>
+<p>例如 <code>User-agent: GPTBot</code> 后接 <code>Disallow: /</code>，这是对该用户代理的一类声明，不代表网站在所有 AI 产品里消失。还要逐条看 <code>OAI-SearchBot</code>、通配规则、具体路径、CDN/WAF 防火墙以及是否误拦截了本应公开的服务页。robots 不是访问控制，包含个人数据的页面必须采用适当认证与权限，不可仅靠 robots 隐藏。</p>
+<h4>操作人员要交的材料</h4>
+<p>保存 robots 原文的地址和抓取日期、源站或 CDN 规则截图、站点所有者的期望策略、变更前后对照。没有管理员权限时只生成建议，不能假装已修改防火墙。</p></article><div class="actions"><a class="btn" href="../labs.html">返回实验清单</a><a class="btn alt" href="../downloads/labs/07.md" download>下载 Markdown 原稿 ↧</a></div></div></main><footer><div class="container"><div class="row"><div><strong style="color:var(--ink)">GEO Handbook</strong><p>开源免费 · 以可验证证据为准 · 最后核查 2026-11-05</p><p>作者：AI酋长Andy · 微信 AIPMAndy <button type="button" data-andy-id style="font:inherit;color:inherit;background:none;border:0;padding:6px;min-height:44px;text-decoration:underline;text-underline-offset:3px;cursor:pointer">复制微信号</button><span role="status"></span> · <a class="textlink" href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a> · <a class="textlink" href="https://metaver.vip/">metaver.vip</a> · <a class="textlink" href="https://www.a6no1.cn/">公司官网</a> · <a class="textlink" href="https://metaver.vip/services">咨询服务</a></p></div><div class="footerlinks"><a href="../downloads/geo-handbook-guide.pdf" download>下载完整 PDF</a><a href="../sources.html">官方依据</a><a href="../services.html">咨询与企业合作</a><a href="https://github.com/AIPMAndy/geo-handbook">GitHub 源码</a><a href="../handbook.html">全部课程</a></div></div></div></footer><a class="mobile-cta" href="../labs.html">立即动手 · 16 个实操实验 →</a><script defer src="../assets/app.js"></script><script defer src="../assets/extras.js"></script></body></html>

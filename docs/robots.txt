@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aipmandy.github.io/geo-handbook/sitemap.xml
+# NOTE: GitHub Pages project paths /geo-handbook/robots.txt are not authoritative.
+# Crawlers read the hostname-root /robots.txt. This project file is only a sample.

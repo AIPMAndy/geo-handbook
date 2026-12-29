@@ -93,7 +93,8 @@ def md_to_html(source,skip_first_heading=False):
 def build():
     write(DOCS/'assets/style.css',CSS);write(DOCS/'assets/app.js',JS)
     write(DOCS/'assets/favicon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#171717"/><path d="M14 44L31 15l7 15 12-9-13 28-7-14Z" fill="#ffffff"/></svg>')
-    shutil.copyfile(ROOT/'llms.txt', DOCS/'llms.txt')
+    for guide in ('llms.txt', 'agent-guide.md', 'task-examples.json'):
+        shutil.copyfile(ROOT/guide, DOCS/guide)
     for name in ('start.css', 'start.js', 'share.jpg', 'tool-language.js'):
         shutil.copyfile(ROOT / 'design' / name, DOCS / 'assets' / name)
     write(DOCS/'index.html',(ROOT/'design/index.html').read_text(encoding='utf-8'))

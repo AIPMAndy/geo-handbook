@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><meta name="description" content="GEO Lab 02，含具体页面入口、操作、测试与失败处理。"><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="utf-8"><meta name="theme-color" content="#ffffff"><title>LAB 02｜30 问：从客户原话到可复测问题池 · GEO Handbook</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://aipmandy.github.io/geo-handbook/labs/02.html"><meta property="og:url" content="https://aipmandy.github.io/geo-handbook/labs/02.html"><meta property="og:title" content="LAB 02｜30 问：从客户原话到可复测问题池"><meta property="og:description" content="GEO Lab 02，含具体页面入口、操作、测试与失败处理。"><meta property="og:type" content="website"><meta property="og:image" content="https://aipmandy.github.io/geo-handbook/assets/share.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "LAB 02｜30 问：从客户原话到可复测问题池 · GEO Handbook", "description": "GEO Lab 02，含具体页面入口、操作、测试与失败处理。", "url": "https://aipmandy.github.io/geo-handbook/labs/02.html", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "AI酋长Andy", "url": "https://metaver.vip/"}, "publisher": {"@type": "Organization", "name": "星觉科技", "url": "https://www.a6no1.cn/"}}</script></head><body><a class="skip" href="#content">跳转到正文</a><header><div class="nav"><a class="brand" href="../index.html"><i aria-hidden="true"></i> GEO Handbook</a><nav class="nav-links" aria-label="主导航"><a href="../index.html">首页</a><a href="../handbook.html">26 章教程</a><a href="../labs.html" aria-current="page">实操实验</a><a href="../cases.html">行业案例</a><a href="../30days.html">30 天计划</a><a href="../tools.html">工具箱</a><a href="../pricing.html">报价测算</a><a href="../operations.html">实验室</a><a href="../templates.html">模板</a><a href="../services.html">企业交付</a><a href="../sources.html">官方依据</a><a class="nav-cta" href="https://metaver.vip/" rel="noopener" target="_blank">认识 Andy ↗</a></nav></div></header><main id="content"><div class="container reading"><div class="pagehead"><div class="crumbs"><a href="../labs.html">16 个实操实验</a> / LAB 02｜30 问：从客户原话到可复测问题池</div><div class="eyebrow">GEO FIELD LAB 02</div><h1>LAB 02｜30 问：从客户原话到可复测问题池</h1><p>按顺序操作并留下证据后，才算完成；这是实际可执行的详细教程。</p></div><article class="md-article"><blockquote class="notice">所属模块：问题研究｜更新时间：2026-11-05｜性质：可复现实验，绝非 AI 引用保证。</blockquote>
+<h3>你做完会得到什么</h3>
+<p>建立固定样本框架：意图、地区、语言、时间、是否含品牌词。</p>
+<h3>准备（0–5 分钟）</h3>
+<p>只需电脑和网络浏览器、自己有权限的站点（部分实验无网站也能完成）。用 <code>docs/</code> 打开网站，用 <code>templates/</code> 保存可编辑文件；所有客户信息请先去标识化。</p>
+<h3>按顺序实操</h3>
+<h4>1. 下载问题库</h4>
+<p>打开 <code>templates/02-question-bank-30.csv</code>；用 Excel 或 Google Sheets 查看列名，复制一份新文件。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>2. 选 10 个意图</h4>
+<p>至少包括 3 个选购比较、2 个价格、2 个解决方案、2 个最佳实践、1 个迁移替换；不同意图可按实际调整。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>3. 每个意图写 3 个问法</h4>
+<p>自然问法、条件限制问法、比较问法；不是简单换同义词堆关键词。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>4. 每条补齐测试环境</h4>
+<p>记录 <code>question_id</code>、国家/语言、目标平台、提问完整文本、意图类别和初始日期。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h4>5. 抽 5 条人工校准</h4>
+<p>逐字读出来：像真人会问吗？是否在问句中偷偷塞了你自己的品牌？如是，单独放入品牌直搜池。</p>
+<p><strong>完成凭证：</strong> 写入今天的日期、页面 URL 或源文件名，并保留能独立复核的截图/报告。</p>
+<h3>最终验收（必须具备）</h3>
+<p>30 条问题中，至少 10 条具备客户来源；有唯一 ID，可下一期复测。</p>
+<h3>常见失败和处理</h3>
+<p>不要改了问题又声称是同一批次的前后对照。</p>
+<p>如果无法访问某个平台或没有后台权限：填写「未执行 / 无权限 / 无数据」，保留截图和阻塞原因，继续做不依赖权限的部分。不要凭空补零。</p>
+<h3>资料来源</h3>
+<p class="item-line">• <a class="textlink" href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener" target="_blank">Google：生成式 AI 搜索优化</a></p>
+<p class="item-line">• <a class="textlink" href="https://developers.openai.com/api/docs/bots" rel="noopener" target="_blank">OpenAI：搜索和训练爬虫</a></p>
+<p class="item-line">• <a class="textlink" href="https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c" rel="noopener" target="_blank">Bing AI Performance</a></p>
+<h3>进阶实操：可直接抄的细节与排障</h3>
+<h4>问法如何分组，才不会混淆</h4>
+<p>把「怎么做 GEO」和「找谁做 GEO」放在两个意图：前者更多是学习，后者可能涉及采购。每个意图写三种真实自然表达，例如「有没有适合小公司的 GEO 咨询」「50 人公司找 GEO 服务先看什么」「GEO 外包怎么判断是不是吹牛」。改写不能凭空添加原问题没有的限制条件，实际测试样本需以确定版本为准。</p>
+<h4>执行细节</h4>
+<p>打开表格后先填写意图，再写 <code>Q01-1</code> 等稳定 ID。用人工标签标明「示例/客户原话/客服记录/公开讨论」；每个问题补一个证据时间戳。在 30 问完成后导出 CSV 并保留版本号（如 <code>baseline-v1.csv</code>），后测不可在原文件内直接覆盖问题原文。新增问题另存 v2。每次对照只看相同平台、地区、日期范围和一致原文的问题，否则显式标记为不同样本。</p>
+<h4>验收复盘</h4>
+<p>抽出 5 个问题让真实目标用户看：是否自然、是否愿意这样发问、能否判断购买前所处阶段。若 3 人里有多数人觉得不自然，重写而不是为了凑齐 30 条上线。</p></article><div class="actions"><a class="btn" href="../labs.html">返回实验清单</a><a class="btn alt" href="../downloads/labs/02.md" download>下载 Markdown 原稿 ↧</a></div></div></main><footer><div class="container"><div class="row"><div><strong style="color:var(--ink)">GEO Handbook</strong><p>开源免费 · 以可验证证据为准 · 最后核查 2026-11-05</p><p>作者：AI酋长Andy · 微信 AIPMAndy <button type="button" data-andy-id style="font:inherit;color:inherit;background:none;border:0;padding:6px;min-height:44px;text-decoration:underline;text-underline-offset:3px;cursor:pointer">复制微信号</button><span role="status"></span> · <a class="textlink" href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a> · <a class="textlink" href="https://metaver.vip/">metaver.vip</a> · <a class="textlink" href="https://www.a6no1.cn/">公司官网</a> · <a class="textlink" href="https://metaver.vip/services">咨询服务</a></p></div><div class="footerlinks"><a href="../downloads/geo-handbook-guide.pdf" download>下载完整 PDF</a><a href="../sources.html">官方依据</a><a href="../services.html">咨询与企业合作</a><a href="https://github.com/AIPMAndy/geo-handbook">GitHub 源码</a><a href="../handbook.html">全部课程</a></div></div></div></footer><a class="mobile-cta" href="../labs.html">立即动手 · 16 个实操实验 →</a><script defer src="../assets/app.js"></script><script defer src="../assets/extras.js"></script></body></html>

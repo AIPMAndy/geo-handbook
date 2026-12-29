@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><head><meta name="description" content="六个可执行的 GEO 验证实验，包含基线、技术检查、答案采样、最小改动和复测。"><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="utf-8"><meta name="theme-color" content="#ffffff"><title>GEO 实验室｜可复核的 AI 搜索验证 · GEO Handbook</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://aipmandy.github.io/geo-handbook/operations.html"><meta property="og:url" content="https://aipmandy.github.io/geo-handbook/operations.html"><meta property="og:title" content="GEO 实验室｜可复核的 AI 搜索验证"><meta property="og:description" content="六个可执行的 GEO 验证实验，包含基线、技术检查、答案采样、最小改动和复测。"><meta property="og:type" content="website"><meta property="og:image" content="https://aipmandy.github.io/geo-handbook/assets/share.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "GEO 实验室｜可复核的 AI 搜索验证 · GEO Handbook", "description": "六个可执行的 GEO 验证实验，包含基线、技术检查、答案采样、最小改动和复测。", "url": "https://aipmandy.github.io/geo-handbook/operations.html", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "AI酋长Andy", "url": "https://metaver.vip/"}, "publisher": {"@type": "Organization", "name": "星觉科技", "url": "https://www.a6no1.cn/"}}</script><link rel="stylesheet" href="assets/evidence-lab.css"></head><body><a class="skip" href="#content">跳转到正文</a><header><div class="nav"><a class="brand" href="index.html"><i aria-hidden="true"></i> GEO Handbook</a><nav class="nav-links" aria-label="主导航"><a href="index.html">首页</a><a href="handbook.html">26 章教程</a><a href="labs.html">实操实验</a><a href="cases.html">行业案例</a><a href="30days.html">30 天计划</a><a href="tools.html">工具箱</a><a href="pricing.html">报价测算</a><a href="operations.html">实验室</a><a href="templates.html">模板</a><a href="services.html">企业交付</a><a href="sources.html">官方依据</a><a class="nav-cta" href="https://metaver.vip/" rel="noopener" target="_blank">认识 Andy ↗</a></nav></div></header><main id="content"><section class="el-hero"><div class="container">
+      <div class="eyebrow">GEO EVIDENCE LAB · REPRODUCIBLE EXPERIMENTS</div>
+      <h1>用一轮真实实验，<br>验证一个 GEO 判断。</h1>
+      <p>选一个真实客户问题，记录改动前的答案，修好一页内容，再按同样条件复测。把猜测与可核验的证据分开。</p>
+      <div class="actions"><a class="btn" href="#e01">开始第一个实验</a><a class="btn alt" href="#protocol">生成实验记录卡</a></div>
+      <div class="el-stats"><span>6 项独立实验</span><span>6 套可编辑表格</span><span>全程保留失败记录</span></div>
+      </div></section>
+      <section class="container el-section"><div class="el-header"><div class="eyebrow">METHOD</div>
+      <h2>先定条件。再动页面。最后再判断。</h2>
+      <p>六个实验按照证据形成的顺序排列。每一项都有具体操作、可下载模板和验收条件。</p></div>
+      <div class="el-grid"><article class="el-card" id="e01">
+          <div class="el-id">实验 E01 <span>25 分钟</span></div>
+          <h2>写出一个可证伪的 GEO 假设</h2><p>不要从「我要做 GEO」开始。先确定一个具体用户问题、一个待改的页面和一个可观察的结果。</p>
+          <ol><li>从真实客服、销售记录或搜索查询中选一个问题，保留匿名化的原话来源。</li><li>写成假设：某个页面的明确改动，可能提高特定 AI 搜索条件下的有效引用。</li><li>先固定问题版本、观察平台、地区、日期和对照页面，再启动改动。</li></ol>
+          <div class="el-exit"><b>通过标准</b><span>实验编号、问题、观察窗口和对照条件齐全；没有真实问题来源时不通过。</span></div>
+          <a href="downloads/operations/01-experiment-plan.csv" download>下载本实验表格 ↗</a>
+        </article><article class="el-card" id="e02">
+          <div class="el-id">实验 E02 <span>30 分钟</span></div>
+          <h2>给目标网页做一次技术体检</h2><p>把「网页打不开」与「没有被 AI 推荐」分开处理。先确认网页有没有阻止被发现的基础问题。</p>
+          <ol><li>用浏览器打开真实 URL，记录 HTTP 状态、主要正文是否无需登录可读。</li><li>检查 title、主要标题、canonical、meta robots；针对真实站点核验根目录 robots.txt。</li><li>核对页面中每个重要事实是否有可信证据，并记录证据缺口。</li></ol>
+          <div class="el-exit"><b>通过标准</b><span>有时间戳和页面版本；有阻断问题则先修复，不进入结果归因。</span></div>
+          <a href="downloads/operations/02-page-readiness.csv" download>下载本实验表格 ↗</a>
+        </article><article class="el-card" id="e03">
+          <div class="el-id">实验 E03 <span>40 分钟</span></div>
+          <h2>建立改动前的回答样本</h2><p>单次截图不能代表稳定表现。要记录具体运行条件，才能知道后续变化是否有比较意义。</p>
+          <ol><li>用固定的非品牌问题提问；保存完整回答和原始可访问链接，注明 AI 平台与日期。</li><li>对同一问题重复采样，不同平台、地区和语言分别建组。</li><li>标注是否触发搜索、是否直接提及品牌、是否出现可验证的目标页面 URL。</li></ol>
+          <div class="el-exit"><b>通过标准</b><span>每个有效样本可回到原始答案；未触发搜索与品牌直搜不混入自然问题分母。</span></div>
+          <a href="downloads/operations/03-answer-captures.csv" download>下载本实验表格 ↗</a>
+        </article><article class="el-card" id="e04">
+          <div class="el-id">实验 E04 <span>45 分钟</span></div>
+          <h2>只修改一个关键内容因素</h2><p>一次改十个地方，结果变化了也不知道是什么原因。用最小改动构建第一轮证据。</p>
+          <ol><li>从页面缺口中选一个主要因素，例如答案不直接、来源不清楚或页面结构混乱。</li><li>保存改动前的版本、提交编号和改动后 URL，标注发布时间。</li><li>能做对照就保留同主题的未改页面；不能做就明确注明本轮只能观察相关性。</li></ol>
+          <div class="el-exit"><b>通过标准</b><span>有可回滚的版本记录，且每项修改能够追溯到实验假设。</span></div>
+          <a href="downloads/operations/04-change-ledger.csv" download>下载本实验表格 ↗</a>
+        </article><article class="el-card" id="e05">
+          <div class="el-id">实验 E05 <span>30 分钟</span></div>
+          <h2>复测并做出继续或停止决定</h2><p>改变了内容，不等于改变了回答。按原来的样本条件复测，再分清哪些结论有依据。</p>
+          <ol><li>使用相同的问题版本、平台、地区和触发条件重新采样，保留未出现引用的结果。</li><li>逐个平台计算有效样本中「提及」和「目标页面 URL 引用」的比例，写明分子分母。</li><li>输出三种结论之一：继续验证、修改假设、停止投入；备注同时期可能的其他变化。</li></ol>
+          <div class="el-exit"><b>通过标准</b><span>复测条件与基线可比较；任何效果结论必须链接到真实记录。</span></div>
+          <a href="downloads/operations/05-review-decision.csv" download>下载本实验表格 ↗</a>
+        </article><article class="el-card" id="e06">
+          <div class="el-id">实验 E06 <span>25 分钟</span></div>
+          <h2>把引用实验连接到真实客户行为</h2><p>只有引用率还不够。需要独立记录访问、咨询和签约，避免把所有新增收入算给 GEO。</p>
+          <ol><li>为目标页面设置正常的咨询入口并按渠道归档访问事件，不采集不必要的个人隐私。</li><li>区分用户自报「在 AI 里看到」、可追踪来源、无法判定来源三类证据。</li><li>输出一页项目复盘：实验做了什么、真实观察到什么、无法证明什么、下一步是什么。</li></ol>
+          <div class="el-exit"><b>通过标准</b><span>每条商业事件有独立依据；不得把无来源的咨询自动归因到本次改动。</span></div>
+          <a href="downloads/operations/06-outcome-trace.csv" download>下载本实验表格 ↗</a>
+        </article></div></section>
+      <section class="container el-protocol" id="protocol">
+      <div class="eyebrow">LOCAL TOOL · EXPERIMENT CARD</div>
+      <h2>生成一张能复核的实验记录卡。</h2>
+      <p>下面的信息只在浏览器本地生成，不提交服务器。先写好对照条件，避免做完才挑选有利的样本。</p>
+      <div class="el-form">
+        <label>客户的原始问题 <input id="lab-question" maxlength="240" placeholder="例：企业如何判断 GEO 项目是否有效？"></label>
+        <label>要修改的页面 <input id="lab-url" maxlength="300" placeholder="https://example.com/guide"></label>
+        <label>比较平台 <select id="lab-platform"><option>ChatGPT Search</option><option>Google AI 搜索</option><option>Bing / Copilot</option><option>其他平台</option></select></label>
+        <label>基线观察日期 <input id="lab-baseline" type="date"></label>
+        <label>复测日期 <input id="lab-after" type="date"></label>
+        <label>实验编号 <input id="lab-id" maxlength="32" placeholder="GEO-EXP-001"></label>
+      </div>
+      <div class="actions"><button class="btn" id="lab-generate" type="button">生成记录卡</button><button class="btn alt" type="button" id="lab-copy">复制记录卡</button></div>
+      <pre id="lab-output" class="el-output" role="status" aria-live="polite">填写上面的条件后生成。</pre>
+      <p class="el-disclaimer">没有有效的改动前记录，就不能把改动后的差异说成已验证的效果。不同模型、账号、地区和日期的结果不可直接合并比较。</p>
+      </section>
+      <section class="container el-references"><h2>核验标准来自哪里？</h2>
+      <p>网站可访问性、爬虫类型和引用监测应优先使用平台官方公开文档，不采用未经验证的「排名捷径」。</p>
+      <div><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener" target="_blank">Google Search Central · AI 搜索基础</a>
+      <a href="https://developers.openai.com/api/docs/bots" rel="noopener" target="_blank">OpenAI · Crawlers</a>
+      <a href="https://www.bing.com/webmasters" rel="noopener" target="_blank">Bing Webmaster Tools</a></div>
+      </section></main><footer><div class="container"><div class="row"><div><strong style="color:var(--ink)">GEO Handbook</strong><p>开源免费 · 以可验证证据为准 · 最后核查 2026-11-05</p><p>作者：AI酋长Andy · 微信 AIPMAndy <button type="button" data-andy-id style="font:inherit;color:inherit;background:none;border:0;padding:6px;min-height:44px;text-decoration:underline;text-underline-offset:3px;cursor:pointer">复制微信号</button><span role="status"></span> · <a class="textlink" href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a> · <a class="textlink" href="https://metaver.vip/">metaver.vip</a> · <a class="textlink" href="https://www.a6no1.cn/">公司官网</a> · <a class="textlink" href="https://metaver.vip/services">咨询服务</a></p></div><div class="footerlinks"><a href="downloads/geo-handbook-guide.pdf" download>下载完整 PDF</a><a href="sources.html">官方依据</a><a href="services.html">咨询与企业合作</a><a href="https://github.com/AIPMAndy/geo-handbook">GitHub 源码</a><a href="handbook.html">全部课程</a></div></div></div></footer><a class="mobile-cta" href="labs.html">立即动手 · 16 个实操实验 →</a><script defer src="assets/app.js"></script><script defer src="assets/extras.js"></script><script>(function(){"use strict";const $=id=>document.getElementById(id);let output="";$("lab-generate").addEventListener("click",function(){const q=$("lab-question").value.trim(),u=$("lab-url").value.trim(),b=$("lab-baseline").value,a=$("lab-after").value,id=$("lab-id").value.trim()||"未编号";if(!q||!u||!b||!a){$("lab-output").textContent="请填写客户问题、目标页面和两个观察日期。";return}if(a<b){$("lab-output").textContent="复测日期不能早于基线日期。";return}if(!/^https?:\/\/[^\s]+$/i.test(u)){$("lab-output").textContent="目标页面需要是完整的 HTTP(S) URL。";return}output=["实验编号："+id,"客户真实问题："+q,"目标页面："+u,"观察平台："+$("lab-platform").value,"基线日期："+b,"复测日期："+a,"准备记录：固定问题文本、地区、账号状态、搜索触发与回答原文","修改记录：保存网页版本及改动说明","验收规则：只在同条件有效样本中比较，展示分子分母和失败样本","允许结论：仅报告观察结果；无法排除其他影响时不得声称因果"].join("\n");$("lab-output").textContent=output});$("lab-copy").addEventListener("click",async function(){if(!output)return;try{await navigator.clipboard.writeText(output);this.textContent="已复制"}catch{$("lab-output").textContent=output+"\n请手动复制上方内容。"}})})();</script></body></html>

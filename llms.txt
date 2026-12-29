@@ -9,9 +9,20 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-14
 
+## [练习与方法出处](https://aipmandy.github.io/geo-handbook/#worked-example)
+
+[智能体指南](https://aipmandy.github.io/geo-handbook/agent-guide.md) · [JSON 输入、错误及预期输出](https://aipmandy.github.io/geo-handbook/task-examples.json) · [打开练习](https://aipmandy.github.io/geo-handbook/#worksheet)
+
+教学模拟，链接说明方法，示例数字不代表实际经营结果。无需登录。输入只在本页处理。不要填写客户资料，也不要将输入放进链接。
+
+100 × 第二项 ÷ 第一项，最多两位小数。极小非零比率显示 <0.01%，极接近 100% 时显示 >99.99%。同一批次、相同范围，第一项大于 0，第二项不能超过第一项。未知数先核实，不能直接填零。
+
+引用和有效咨询分别计数。后者须确认来源、具体需求及跟进许可。
+
+- [12 条 AI 回答中有 3 条能回到原文，怎么算？](https://aipmandy.github.io/geo-handbook/#exercise-1) 按同一平台、地区、语言和问题集，排除品牌直搜及未生成回答的样本。逐条打开自有链接，核对原文支持该断言。3 ÷ 12 = 25%，每条回答最多计一次。
+
 ## 这是什么
 
-!GEO Handbook 宣传封面docs/assets/social-preview.svg
 让值得被看见的内容，被 AI 找到；让真实的用户问题，变成可核验的商业结果。
 
 ## 内容目录
